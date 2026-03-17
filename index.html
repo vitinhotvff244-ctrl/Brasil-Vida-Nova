@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brasil Vida Nova RPG</title>
+
+<link href="https://brasilvidanovarpg.com">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #0f0f0f, #1a0000);
+    color: white;
+}
+
+/* HEADER */
+header {
+    padding: 25px;
+    text-align: center;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #ff2e2e;
+}
+
+.hero p {
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* BUTTON */
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, red, darkred);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* CARDS */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    margin: 15px;
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(255,0,0,0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0d0d0d;
+    margin-top: 30px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🔥 Brasil Vida Nova RPG 🔥
+</header>
+
+<section class="hero">
+    <h1>Bem-vindo ao Melhor Servidor RPG</h1>
+    <p>Viva sua história em um mundo totalmente imersivo!</p>
+    <button class="btn" onclick="copiarIP()">🎮 Copiar IP</button>
+</section>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🌐 Conexão</h2>
+        <p><strong>IP:</strong> 190.102.40.7:7809</p>
+    </div>
+
+    <div class="card">
+        <h2>💬 Discord</h2>
+        <p>Entre na comunidade</p>
+        <a href="https://discord.gg/abqJhX4jT" target="_blank">
+            <button class="btn">Entrar</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>👥 Players Online</h2>
+        <p id="players">Carregando...</p>
+    </div>
+
+</div>
+
+<footer>
+© 2026 Brasil Vida Nova RPG
+</footer>
+
+<script>
+function copiarIP() {
+    navigator.clipboard.writeText("190.102.40.7:7809");
+    alert("IP copiado!");
+}
+
+// Simulação (depois posso colocar real)
+setInterval(() => {
+    let players = Math.floor(Math.random() * 150);
+    document.getElementById("players").innerText = players + " players online";
+}, 2000);
+</script>
+
+</body>
+</html>
